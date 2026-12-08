@@ -29,5 +29,8 @@ working with your homework repositories.
 
 ## Optional
 
+-   [GPU resources beyond the course server](free-gpu-resources.md): free and
+  low-cost GPUs for your final project (Columbia's Insomnia cluster, NSF
+  ACCESS, NAIRR, cloud credits, Kaggle, Colab), with a summary and price table.
 -   [Using your own GCP GPU credit](gcp-personal-gpu.md): run GPU workloads on
   your personal Google Cloud account instead of the shared course GPU.
