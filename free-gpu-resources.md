@@ -177,8 +177,9 @@ What 400,000 credits buy (from the
     login docs.
 
 Half of the credits arrive at approval; the rest after a short progress
-report. Columbia RCS helps with onboarding; see
-[Columbia's ACCESS page](https://www.cuit.columbia.edu/national-hpc-access).
+report. Columbia Research Computing helps with onboarding: email
+`hpc-support@columbia.edu`, or see the ACCESS section of the
+[CUIT HPC docs](https://columbiauniversity.atlassian.net/wiki/spaces/rcs/pages/1282539549).
 
 ### NAIRR Start-Up projects
 
